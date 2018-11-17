@@ -1,1 +1,1 @@
-Test-Driven Development with Python By RanJi.Copyright2018 RanJi.
+利用TDD(测试驱动开发)方法开发Python Web应用。版权归JiRan所有 2018.
