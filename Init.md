@@ -46,5 +46,12 @@ $ git init .
 ```
 $ ls
 db.sqlite3  functional_tests.py  manage.py*  pytodo/
-
+$ echo "db.sqlite3" >> .gitignore
+$ git add .
+$ git status
+$ git rm -r --cached pytodo/__pycache__
+$ echo "__pycache__" >> .gitignore
+$ echo "*.pyc" >> .gitignore
+$ git status
+$ git commit -m 'init pytodo with django'
 ```
