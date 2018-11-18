@@ -36,9 +36,15 @@ $ python functional_tests.py
 ```
 > ##### 创建Git仓库，并把它上传到GitHub吧
 ```
+#把functional_tests.py文件移动到创建好的项目目录下
 $ ls 
 functional_tests.py  pytodo
 $ mv functional_tests.py pytodo/
 $ cd pytodo
 $ git init .
+```
+```
+$ ls
+db.sqlite3  functional_tests.py  manage.py*  pytodo/
+
 ```
