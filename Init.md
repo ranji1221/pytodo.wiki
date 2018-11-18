@@ -9,10 +9,19 @@ from selenium import webdriver
 #设置浏览器参数，解决访问Google浏览器不安全访问被阻止的问题
 options = webdriver.ChromeOptions()
 options.add_argument('--user-data-dir=C:\\Users\\Administrator\\AppData\\Local\\Google\\Chrome\\User Data\\RanJi')
-#启动Google浏览器，注意要下载Google浏览器的驱动程序，放置在Path环境变量中
+#启动Google浏览器，注意要下载对应Google浏览器的驱动程序，放置在Path环境变量中
+#驱动的下载地址：http://chromedriver.storage.googleapis.com/index.html
 browser = webdriver.Chrome(chrome_options=options)
 
-# Edith has heard about a cool new online to-do app. She goes
-# to check out its homepage
 browser.get('http://localhost:8000')
+
+assert 'Django' in browser.title
+```
+```command
+#尝试执行命令
+$ python functional_tests.py
+Traceback (most recent call last):
+  File "functional_tests.py", line 12, in <module>
+    assert 'Django' in browser.title
+AssertionError
 ```
