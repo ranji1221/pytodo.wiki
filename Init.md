@@ -44,9 +44,11 @@ $ cd pytodo
 $ git init .
 ```
 ```
+#本地使用Git管理项目
 $ ls
 db.sqlite3  functional_tests.py  manage.py*  pytodo/
 $ echo "db.sqlite3" >> .gitignore
+$ echo "# pytodo" >> README.md
 $ git add .
 $ git status
 $ git rm -r --cached pytodo/__pycache__
@@ -55,3 +57,9 @@ $ echo "*.pyc" >> .gitignore
 $ git status
 $ git commit -m 'init pytodo with django'
 ```
+```
+#把本地的Git项目推送到github上
+$ git remote add origin https://github.com/ranji1221/pytodo.git
+$ git push -u origin master
+```
+> ##### 哈哈，终于大功告成啦！我们成功的迈出了TDD开发项目的第一步，这是值得庆祝的事儿！祝你好运！
