@@ -2,7 +2,6 @@
 > ##### 对我来说，它是我脑海中的一个声音，告诉我要一直走在测试这条正确的道路上，就像卡通片中在肩膀上浮现的天使或者魔鬼一样，只是没有那么咄咄逼人。我希望让测试山羊也扎根于你的脑海中。
 > ##### 遵从测试山羊的教诲，没有测试什么也别做。向山羊老师学习一步一个脚印，开始吧。
 > ##### 在你想保存项目代码的地方新建一个Python文件，命名为functional_tests.py，并输入一下代码：
-> ##### 
 ```python
 from selenium import webdriver
 
@@ -24,4 +23,9 @@ Traceback (most recent call last):
   File "functional_tests.py", line 12, in <module>
     assert 'Django' in browser.title
 AssertionError
+```
+> ##### 如果Chrome驱动没有问题，你也安装了Chrome浏览器，你应该会看到弹出一个浏览器窗口，并尝试打开localhost:8000，然后会看到上述的错误信息。接着，Google浏览器会停留在桌面上，等待你去关闭它。这可能会让你生气，我们稍后会修正这个问题。
+> ##### 让我们的Django运行起来，创建我们的示例项目吧。
+```create project
+$ django-admin.py startproject pytodo
 ```
