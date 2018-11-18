@@ -34,3 +34,8 @@ $ python manage.py runserver
 $ python functional_tests.py
 #这回你会发现没有了丑陋的AssertionError了，这虽然看起来没什么，但毕竟是我们通过的第一个测试啊！值得庆祝。
 ```
+> ##### 创建Git仓库，并把它上传到GitHub吧
+```
+$ ls 
+functional_tests.py
+```
