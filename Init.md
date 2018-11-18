@@ -28,4 +28,9 @@ AssertionError
 > ##### 让我们的Django运行起来，创建我们的示例项目吧。
 ```create project
 $ django-admin.py startproject pytodo
+$ cd pytodo/
+$ python manage.py runserver
+#让你的django项目跑起来，默认占8000端口，另外再启动一个终端，输入命令
+$ python functional_tests.py
+#这回你会发现没有了丑陋的AssertionError了，这虽然看起来没什么，但毕竟是我们通过的第一个测试啊！值得庆祝。
 ```
