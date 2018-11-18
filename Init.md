@@ -37,5 +37,8 @@ $ python functional_tests.py
 > ##### 创建Git仓库，并把它上传到GitHub吧
 ```
 $ ls 
-functional_tests.py
+functional_tests.py  pytodo
+$ mv functional_tests.py pytodo/
+$ cd pytodo
+$ git init .
 ```
